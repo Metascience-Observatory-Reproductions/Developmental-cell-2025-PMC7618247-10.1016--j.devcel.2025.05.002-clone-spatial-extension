@@ -84,7 +84,7 @@ Produced from `compare.csv` (shown to 4 decimals; `compare.csv` holds the exact 
 - **Unused draws.** 80 stream positions are never used (the list is printed by `replay.py`), in 16 runs of 2–6 positions, one at each of the 16 CM groups that has a gap before it (the first run is positions 0–5). The 4 positions 1025–1028 belong to the undetermined Y block of clone 57 ECr.
 - **First X cell of 12 CM groups.** In clones 6, 15, 19, 21, 24, 30, 31, 57, 62, 64, 65, 68 the first X value equals the draw at the first position of the gap before the group (for clone 6: position 109), not the draw at the block start (115). The remaining X values of the group use the block positions. Four other CM groups preceded by unused draws (clones 2, 4, 13, 67) use the block start.
 - **11 cells** are not claimed (above).
-- **Other sheets.** The other 12 sheets (counts, dates, ratios, probabilities) were screened and gave no finding (`screen/run_meta_original_screen.json`: 389 sequences tested, one finding, this one).
+- **Other sheets.** The other 12 sheets (counts, dates, ratios, probabilities) were screened and gave no finding (the screen's run record: 389 sequences tested, one finding, this one).
 - Nothing was compared with the figures: Figure S6 is not in the files used.
 
 ## Open checks
