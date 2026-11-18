@@ -12,6 +12,10 @@
 Miquel Sendra, Katie McDole, Juan de Dios Hourcade, Susana Temiño, Morena Raiola, Léo Guignard, Philipp J. Keller, Jorge N. Domínguez, Miguel Torres. "Myocardium and endocardium of the early mammalian heart tube arise from independent multipotent lineages specified at the primitive streak". *Developmental Cell* 60(18):2434–2444.e5, 2025.
 DOI: [10.1016/j.devcel.2025.05.002](https://doi.org/10.1016/j.devcel.2025.05.002) · Europe PMC: [PMC7618247](https://europepmc.org/article/PMC/PMC7618247)
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 Supplementary workbook `EMS209379-supplement-Data_S1.xlsx` (Data S1). The Key Resources Table lists it as "Clone collection metadata | This paper | Data S1", and the captions of Figures 1–3 give "Source data: Data S1". Sheet `5.4 spatial_extension` has the columns `Clone_ID`, `Celltype` (CM or ECr), `X(micron)`, `Y(micron)`, `Z(micron)` and an unnamed index column (0–505, called `index` here). It holds 273 CM and 233 ECr cells from 18 clones (36 groups, each one block of rows). The Results section ("Lineage relationships of CMs and ECrs with other mesodermal tissues") says: "In addition, ECr showed a greater spatial extension than CM in CM + ECr clones (Figures S6E–S6G)." The link between that sentence and this sheet is inferred from the sheet name; the Figure S6 legends are in Document S1, which is not part of the files used here.
@@ -194,7 +198,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Acknowledgments). "This work was funded by grants PGC2018-096486-B-I00 and PID2022-140058NB-C31 from the Agencia Estatal de Investigación to M.T.; European Commission H2020 Program grant SC1-BHC-07-2019. Ref. 874764 “REANIMA” to M.T., Comunidad de Madrid grant P2022/BMD-7245 CARDIOBOOST-CM to M.T."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
